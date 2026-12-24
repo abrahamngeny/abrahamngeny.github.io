@@ -1,7 +1,7 @@
 # abrahamngeny.github.io
 
 Personal site for Abraham Ngeny — Medical Imaging Specialist (MRI, CT & Ultrasound),
-MSc (Magnetic Resonance Imaging), Glasgow Caledonian University.
+MSc Diagnostic Imaging (Magnetic Resonance Imaging), Glasgow Caledonian University.
 
 Live at **https://abrahamngeny.github.io**
 
